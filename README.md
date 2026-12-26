@@ -1,13 +1,12 @@
 # Бугант Тайяр Интернэйшнл Трейд ХХК
 
-Байгууллагын вэбсайт. Нэг хуудастай, програм суулгах шаардлагагүй HTML сайт.
+Байгууллагын вэбсайт. Зургаан хуудастай, програм суулгах шаардлагагүй HTML сайт. Нээлттэй хаяг: https://bugant.pages.dev (Cloudflare Pages, `main` салбараас өөрөө шинэчлэгдэнэ).
 
-- `index.html` - хуудасны бүх текст, загвар, код
+- `index.html`, `about.html`, `technology.html`, `products.html`, `safety.html`, `contact.html` - хуудсууд
+- `style.css` - загвар
+- `script.js` - цэс, өдөр/шөнийн горим, маягт
 - `img/` - зургууд
 - `fonts/` - Geologica, Onest фонтууд (SIL Open Font License)
-
-## Нээх
-Settings → Pages → Source: *Deploy from a branch* → `main`, `/ (root)` → Save.
 
 ## Холбоо барих маягт
 Хүсэлтүүд FormSubmit үйлчилгээгээр buganttire@gmail.com руу ирнэ. Анхны хүсэлтийн дараа ирэх баталгаажуулах захидлыг зөвшөөрнө үү.
