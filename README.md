@@ -3,6 +3,7 @@
 Байгууллагын вэбсайт. Зургаан хуудастай, програм суулгах шаардлагагүй HTML сайт. Нээлттэй хаяг: https://bugant.pages.dev (Cloudflare Pages, `main` салбараас өөрөө шинэчлэгдэнэ).
 
 - `index.html`, `about.html`, `technology.html`, `products.html`, `safety.html`, `contact.html` - хуудсууд
+- `en/` - мөн хуудсуудын англи хувилбар (текст засвал монгол, англи хоёуланг нь засна)
 - `style.css` - загвар
 - `script.js` - цэс, өдөр/шөнийн горим, маягт
 - `img/` - зургууд
