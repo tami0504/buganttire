@@ -8,6 +8,7 @@ const sc=()=>$('#hd').classList.toggle('on',scrollY>40||m.classList.contains('op
 // day and night
 $('#theme').addEventListener('click',()=>{const d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches,n=d?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('bugant-theme',n)}catch(e){}});
 if($('#form')){
+const pick=()=>{const t={nii:'t1',avah:'t2',horongo:'t3'}[location.hash.slice(1)];if(t){document.getElementById(t).checked=true;$('#req').scrollIntoView()}};pick();addEventListener('hashchange',pick);document.querySelectorAll('.q').forEach(a=>a.addEventListener('click',()=>setTimeout(pick)));
 // contact: the form posts to FormSubmit, which emails the address below
 const TO='buganttire@gmail.com',say=(t,bad)=>{$('#msg').textContent=t;$('#msg').classList.toggle('bad',!!bad)},val=i=>$(i).value.trim(),topic=()=>$('input[name=topic]:checked').value;
 const text=()=>`Сэдэв: ${topic()}\nНэр, байгууллага: ${val('#nm')}\nУтас: ${val('#ph')}\nИ-мэйл: ${val('#em')||'-'}\n\n${val('#tx')}`;
